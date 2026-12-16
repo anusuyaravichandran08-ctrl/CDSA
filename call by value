@@ -1,0 +1,13 @@
+#include <stdio.h>
+void change(int A);
+int main (){
+    int k = 19;
+    change(k);
+    printf("In main:k=%d\n",k);
+    return 0;
+}
+void change(int A)
+{
+    A=100;
+    printf("In change: A=%d\n",A);
+}
