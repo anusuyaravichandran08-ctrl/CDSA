@@ -1,0 +1,14 @@
+
+#include <stdio.h>
+int getnumber();
+int main() 
+{
+    int a;
+    a = getnumber();
+    printf("number = %d\n",a);
+    return 0;
+}
+int getnumber()
+{
+    return 100;
+}
