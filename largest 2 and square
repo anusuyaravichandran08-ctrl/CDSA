@@ -1,0 +1,21 @@
+#include <stdio.h>
+int largest(int a,int b);
+int square(int n);
+
+int main()
+{
+    printf("Largest=%d\n",largest (20,54));
+    printf("Square of 6=%d\n",square(6));
+    return 0;
+}
+int largest (int a, int b)
+{
+    if(a>b)
+        return a;
+    else
+        return b;
+}
+int square(int s)
+{
+    return s*s;
+}
