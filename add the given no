@@ -1,0 +1,13 @@
+#include <stdio.h>
+int sd(int n)
+{
+    if(n==0)
+        return 0;
+    return (n%10)+sd(n/10);
+}
+
+int main() {
+
+    printf("%d",sd(1234567890));
+    return 0;
+}
